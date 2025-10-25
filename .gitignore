@@ -1,0 +1,5 @@
+python_venv/
+Datasets/
+uploads/
+*.png
+*Zone.Identifier
